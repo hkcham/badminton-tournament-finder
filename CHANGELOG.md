@@ -533,3 +533,50 @@ a changelog entry or committing. Those edits were re-checked against TournamentS
   events, and Pioneer Badminton via its two event pages: Fall Open unchanged, Team Tournament still canceled).
 - All other "Online Entry" countdowns still match the stored deadlines. League search still shows only the 3 leagues
   already tracked.
+
+## 2026-12-02
+
+Note: no runs were committed between Oct 14 and Dec 1. Passes through Nov 20 edited js/data.js but stopped before
+writing a changelog entry or committing, so the live site was stale. Every still-upcoming event from those passes was
+re-checked against TournamentSoftware today and is published with this entry.
+
++ Added '2026 OBA Beginner Women's Doubles Tournament' (Oregon Badminton Academy, Beaverton, OR, Dec 5): found via
+  TournamentSoftware, deadline Dec 3, 11:59 PM PST. Venue geocoded with Nominatim; 0 entries so far.
++ Added 'Vistara Badminton Winter Open Championship 2026' (Vistara Sports, Lewisville, TX, Dec 20): found via
+  TournamentSoftware, deadline Dec 18, 11:59 PM CST; 5 entries.
++ Added 'UNC Open 2027' (Peak Sports, Morrisville, NC, Jan 29-31): found via TournamentSoftware, deadline Jan 15,
+  11:59 PM EST; 2 entries.
++ Added '2026 Pioneer Funky Doubles' (Pioneer Badminton, Bolingbrook, IL, Dec 27): found via its Facebook event page,
+  registration and payment deadline Dec 23, $30 per person.
++ Added '2027 Chicago Senior Open Championship' (Shannon Pohl Badminton Academy, Vernon Hills, IL, Mar 5-7, 2027):
+  found via its Facebook event page, deadline Feb 21, 11:59 PM CST, $20,000 total prizes. Registration is not open yet.
++ Published from the uncommitted Oct 14 to Nov 20 passes (still upcoming, confirmed today): Fortius South Closed
+  Regional Championships, CSC Badminton Tournament (Closed, Greenville), Capital Badminton NE Open Local Championships,
+  Gator Smash 2026, NY Open - Tommy Cup, Synergy NC South Open Local Championships, ShuttleZone Open 2027, NWBA Yonex
+  Cup 2027, Arch St. Louis Spring Open, CAN-AM Elite Flight Ace Holiday Challenge, ABC Peach Open, IBC Junior Winter
+  Challenge, DK Winter Open and UChicago Firebird Open 2027. Five more from those passes are already over (Aileen
+  Primero Memorial F26, New Hope Thanksgiving, Peak Turkey Smash, Schafer South OLC, Club28 Thanksgiving). Those
+  passes also moved the U.S. Adult Nationals to its TournamentSoftware page (deadline Dec 3, 11:59 AM PST), renamed
+  the Pioneer open to 'Winter 2026 Pioneer Badminton Open' and updated 'CBA Hundred Open 2026' to Dec 12-13.
+~ Updated 'CSC Badminton Tournament - Closed (Greenville - Upstate Only)' deadline from Dec 1 to Dec 3, 11:59 PM EST,
+  per its TournamentSoftware page.
+~ Updated 'Gator Smash 2026' deadline from Dec 1 to Dec 3, 12:00 PM EST, per its TournamentSoftware page.
+~ Updated '2026 Synergy NC South Open Local Championships' deadline from Dec 3 to Dec 10, 11:59 AM PST, and its name
+  to match TournamentSoftware (was '2026 Synergy South Open Local Championships').
+~ Updated '2026 Fortius South Closed Regional Championships' start date from Dec 4 to Dec 5 and '2026 Capital
+  Badminton NE Open Local Championships' start date from Dec 5 to Dec 4, per their TournamentSoftware pages.
+~ Renamed '2026 Austin Open' to '2026 HNDRD Austin Open' to match TournamentSoftware.
+~ Refreshed entry counts on 24 upcoming TournamentSoftware events (Los Cab Winter Open read directly on
+  scba.tournamentsoftware.com); 21 changed since Nov 20. Biggest jumps: CAN-AM Holiday Challenge 14 to 199, Arena
+  SoCal ORC 136 to 278, Austin Open 66 to 200, Vistara South OLC 44 to 164, NVBC Open 36 to 142, NY Open 120 to 220,
+  Gator Smash 14 to 108, Capital NE OLC 198 to 285.
+- Skipped 'BBC Xmas Tournament 2026' (Wed Dec 16 and Sun Dec 20, Boulder Badminton Club): club handicap events with
+  no online entry and the pairs already drawn. Skipped '2026 NBA Jr. Thanksgiving Tournament (Internal)': internal
+  club event, already under way with entry closed.
+- Skipped 'US Open 2027', 'Arise International Challenge 2027' and 'LA International 2027': all three sit behind the
+  BWF login with entry via national federations and no public venue or deadline details yet.
+- No leagues: the TournamentSoftware league search returns 0 US badminton leagues through Dec 2027.
+- Checked 3 Facebook pages: SAABHOU (only past events), Pioneer Badminton via its event pages (Winter Open unchanged,
+  Team Tournament still canceled, Funky Doubles new) and Capital Badminton Academy (events page no longer available
+  without login).
+- All other "Online Entry" countdowns still match the stored deadlines.
